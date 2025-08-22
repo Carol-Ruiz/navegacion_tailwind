@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #c5b2d6 !important; 
+  color: #3b0764;            /* texto morado oscuro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces */
+a {
+  color: #a855f7; /* morado */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #7e22ce;
+}
+
+/* Encabezado */
+header {
+  background: linear-gradient(to right, #55285c, #f472b6); 
+  padding: 16px 24px;
+  color: white;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
